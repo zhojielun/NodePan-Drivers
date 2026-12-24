@@ -1,0 +1,2190 @@
+{
+ "sdk": 1,
+ "drivers": [
+  {
+   "name": "115",
+   "displayName": "115网盘",
+   "version": "1.0.0",
+   "description": "115 Cloud through its web API, logged in with a cookie or a scanned QR code.",
+   "openlist": [
+    "115 Cloud"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "115 Cloud through its web API, logged in with a cookie or a scanned QR code.": "通过网页版 API 访问 115 网盘，使用 Cookie 或扫码登录。"
+    },
+    "en": {
+     "115网盘": "115 Cloud"
+    }
+   },
+   "file": "drivers/115.js",
+   "sha256": "73612556b4961675167b795af2ba00a56c252acd2399ca1b4cf844c5adae6c6d"
+  },
+  {
+   "name": "115-open",
+   "displayName": "115开放平台",
+   "version": "1.0.0",
+   "description": "115 Cloud through the official open platform API.",
+   "openlist": [
+    "115 Open"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "115 Cloud through the official open platform API.": "通过官方开放平台 API 访问 115 网盘。"
+    },
+    "en": {
+     "115开放平台": "115 Open Platform"
+    }
+   },
+   "file": "drivers/115-open.js",
+   "sha256": "6468341a8d9df0d9130a22d3ac7d8ab4bef8233a4536f8b21fe1955d43d0e30d"
+  },
+  {
+   "name": "115-share",
+   "displayName": "115分享",
+   "version": "1.0.0",
+   "description": "Browse a 115 share link with a logged-in 115 account.",
+   "openlist": [
+    "115 Share"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse a 115 share link with a logged-in 115 account.": "使用已登录的 115 账号浏览 115 分享链接。"
+    },
+    "en": {
+     "115分享": "115 Share"
+    }
+   },
+   "file": "drivers/115-share.js",
+   "sha256": "b4b7090267a5702739f590ad343e070b311481b7f6d375878a64eef3b8775659"
+  },
+  {
+   "name": "123",
+   "displayName": "123云盘",
+   "version": "1.0.0",
+   "description": "123Pan through the web API (username + password).",
+   "openlist": [
+    "123Pan"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "123Pan through the web API (username + password).": "通过网页版 API 访问 123 云盘（用户名 + 密码）。"
+    },
+    "en": {
+     "123云盘": "123Pan"
+    }
+   },
+   "file": "drivers/123.js",
+   "sha256": "f8789f8335faec1e676eb62cca007ed395823d7f9e5ce07da7baddb87ebddaba"
+  },
+  {
+   "name": "123-link",
+   "displayName": "123云盘直链",
+   "version": "1.0.0",
+   "description": "Read-only tree of 123Pan direct links, optionally signed with the URL auth key.",
+   "openlist": [
+    "123PanLink"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Read-only tree of 123Pan direct links, optionally signed with the URL auth key.": "123 云盘直链的只读目录树，可选用 URL 鉴权密钥签名。"
+    },
+    "en": {
+     "123云盘直链": "123Pan Direct Links"
+    }
+   },
+   "file": "drivers/123-link.js",
+   "sha256": "95d2bf5b79404af921a37e6d6a7316b467787f209322d5bf3e363e4d9b35ba03"
+  },
+  {
+   "name": "123-open",
+   "displayName": "123云盘开放平台",
+   "version": "1.0.0",
+   "description": "123Pan through the official open platform API.",
+   "openlist": [
+    "123 Open"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "123Pan through the official open platform API.": "通过官方开放平台 API 访问 123 云盘。"
+    },
+    "en": {
+     "123云盘开放平台": "123Pan Open Platform"
+    }
+   },
+   "file": "drivers/123-open.js",
+   "sha256": "fbc05bbf2ccb017f2810809dee6abbba78b83fd72f11361582400aca97cfc3ed"
+  },
+  {
+   "name": "123-share",
+   "displayName": "123云盘分享",
+   "version": "1.0.0",
+   "description": "Browse a 123Pan share link.",
+   "openlist": [
+    "123PanShare"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse a 123Pan share link.": "浏览 123 云盘分享链接。"
+    },
+    "en": {
+     "123云盘分享": "123Pan Share"
+    }
+   },
+   "file": "drivers/123-share.js",
+   "sha256": "712b209a0590b21ebaccad1dc65036c7cabccdf485eecf92a8fdab28a758fc27"
+  },
+  {
+   "name": "139",
+   "displayName": "中国移动云盘",
+   "version": "1.0.0",
+   "description": "China Mobile 139 Cloud (personal, family, group and share links).",
+   "openlist": [
+    "139Yun"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "China Mobile 139 Cloud (personal, family, group and share links).": "中国移动云盘（个人云、家庭云、共享群和分享链接）。"
+    },
+    "en": {
+     "中国移动云盘": "China Mobile Cloud (139)"
+    }
+   },
+   "file": "drivers/139.js",
+   "sha256": "b8cb988895ea20732448392841a07b9f9135997c3cae03838707cf0b94d49d9a"
+  },
+  {
+   "name": "189",
+   "displayName": "天翼云盘",
+   "version": "1.0.0",
+   "description": "China Telecom 189 Cloud (cloud.189.cn web API). Try the 189pc driver if this one does not work.",
+   "openlist": [
+    "189Cloud"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "China Telecom 189 Cloud (cloud.189.cn web API). Try the 189pc driver if this one does not work.": "中国电信天翼云盘（cloud.189.cn 网页版 API）。如果无法使用，请改用“天翼云盘客户端”驱动。"
+    },
+    "en": {
+     "天翼云盘": "China Telecom Cloud (189)"
+    }
+   },
+   "file": "drivers/189.js",
+   "sha256": "c5f082b2022f4cdfee054a41d66ac9aca7293882770187b5f556b3b056201819"
+  },
+  {
+   "name": "189-tv",
+   "displayName": "天翼云盘 TV",
+   "version": "1.0.0",
+   "description": "China Telecom 189 Cloud via the TV client API (QR login), personal or family cloud.",
+   "openlist": [
+    "189CloudTV"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "China Telecom 189 Cloud via the TV client API (QR login), personal or family cloud.": "通过 TV 客户端 API 访问天翼云盘（扫码登录），支持个人云和家庭云。"
+    },
+    "en": {
+     "天翼云盘 TV": "China Telecom Cloud (189) TV"
+    }
+   },
+   "file": "drivers/189-tv.js",
+   "sha256": "134afa044607303ebeca1b5892b4c2eed77a70c308bf79ae81401f9ce045c4d2"
+  },
+  {
+   "name": "189pc",
+   "displayName": "天翼云盘客户端",
+   "version": "1.0.0",
+   "description": "China Telecom 189 Cloud (天翼云盘) via the PC client API, personal or family space.",
+   "openlist": [
+    "189CloudPC"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "China Telecom 189 Cloud (天翼云盘) via the PC client API, personal or family space.": "通过电脑客户端 API 访问天翼云盘，支持个人云和家庭云。"
+    },
+    "en": {
+     "天翼云盘客户端": "China Telecom Cloud (189) PC",
+     "China Telecom 189 Cloud (天翼云盘) via the PC client API, personal or family space.": "China Telecom 189 Cloud via the PC client API, personal or family space."
+    }
+   },
+   "file": "drivers/189pc.js",
+   "sha256": "753bad900e023f23a3653bc6f12cdb795dc93f39813b1c601f1ef9e8b2f7f7b4"
+  },
+  {
+   "name": "alias",
+   "displayName": "Alias",
+   "version": "1.0.0",
+   "description": "Merge one or more cf-pan paths into a single mount.",
+   "openlist": [
+    "Alias"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Alias": "别名（合并目录）",
+     "Merge one or more cf-pan paths into a single mount.": "将一个或多个网盘路径合并成一个挂载。"
+    },
+    "en": {}
+   },
+   "file": "drivers/alias.js",
+   "sha256": "21cd97cb306f893ca2e5e9ad5ba7ed5c6b24380ec4240a2a3d5f728f955e2b27"
+  },
+  {
+   "name": "alidoc",
+   "displayName": "钉钉文档",
+   "version": "1.0.0",
+   "description": "DingTalk Docs (钉钉文档 / alidocs.dingtalk.com) file space via the web API.",
+   "openlist": [
+    "AliDoc"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "DingTalk Docs (钉钉文档 / alidocs.dingtalk.com) file space via the web API.": "通过网页版 API 访问钉钉文档（alidocs.dingtalk.com）的文件空间。"
+    },
+    "en": {
+     "钉钉文档": "DingTalk Docs",
+     "DingTalk Docs (钉钉文档 / alidocs.dingtalk.com) file space via the web API.": "DingTalk Docs (alidocs.dingtalk.com) file space via the web API."
+    }
+   },
+   "file": "drivers/alidoc.js",
+   "sha256": "51761193e3c3cd39bc80c06b1c0bc93f5bbdce52e7b7ef9b8c6716d91a1e66ab"
+  },
+  {
+   "name": "aliyundrive",
+   "displayName": "阿里云盘",
+   "version": "1.0.0",
+   "description": "Aliyun Drive (阿里云盘) through the web API with refresh token. Deprecated upstream; prefer aliyundrive-open.",
+   "openlist": [
+    "Aliyundrive"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Aliyun Drive (阿里云盘) through the web API with refresh token. Deprecated upstream; prefer aliyundrive-open.": "通过网页版 API 和刷新令牌访问阿里云盘。上游已不推荐，建议使用“阿里云盘 Open”。"
+    },
+    "en": {
+     "阿里云盘": "Aliyun Drive",
+     "Aliyun Drive (阿里云盘) through the web API with refresh token. Deprecated upstream; prefer aliyundrive-open.": "Aliyun Drive through the web API with refresh token. Deprecated upstream; prefer Aliyun Drive Open."
+    }
+   },
+   "file": "drivers/aliyundrive.js",
+   "sha256": "67a7f12ee78fddb3e862f7e64f99c0392895be41c5c50c4f8c66d62af7506cd9"
+  },
+  {
+   "name": "aliyundrive-open",
+   "displayName": "阿里云盘 Open",
+   "version": "1.0.0",
+   "description": "Aliyun Drive (阿里云盘) through the official open platform API.",
+   "openlist": [
+    "AliyundriveOpen"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Aliyun Drive (阿里云盘) through the official open platform API.": "通过官方开放平台 API 访问阿里云盘。"
+    },
+    "en": {
+     "阿里云盘 Open": "Aliyun Drive Open",
+     "Aliyun Drive (阿里云盘) through the official open platform API.": "Aliyun Drive through the official open platform API."
+    }
+   },
+   "file": "drivers/aliyundrive-open.js",
+   "sha256": "bc04b792aab066ec435630ad48b6fbaaf37bdb54d64e0d5f51ee58c6d53b2e3c"
+  },
+  {
+   "name": "aliyundrive-share",
+   "displayName": "阿里云盘分享",
+   "version": "1.0.0",
+   "description": "Browse an Aliyun Drive (阿里云盘) share link.",
+   "openlist": [
+    "AliyundriveShare"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse an Aliyun Drive (阿里云盘) share link.": "浏览阿里云盘分享链接。"
+    },
+    "en": {
+     "阿里云盘分享": "Aliyun Drive Share",
+     "Browse an Aliyun Drive (阿里云盘) share link.": "Browse an Aliyun Drive share link."
+    }
+   },
+   "file": "drivers/aliyundrive-share.js",
+   "sha256": "0efc8071424fa3ddba4be711a3c961f86cc76180aa1d7dd316636dc963866948"
+  },
+  {
+   "name": "autoindex",
+   "displayName": "AutoIndex",
+   "version": "1.0.0",
+   "description": "Any HTML directory listing, parsed with configurable XPath expressions (read-only).",
+   "openlist": [
+    "AutoIndex"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "AutoIndex": "AutoIndex 目录索引",
+     "Any HTML directory listing, parsed with configurable XPath expressions (read-only).": "任意 HTML 目录列表页，用可配置的 XPath 表达式解析（只读）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/autoindex.js",
+   "sha256": "d171b15b99c5fcc16956890ca888018598adcf1f6cd951fa38768729f668df7f"
+  },
+  {
+   "name": "azure-blob",
+   "displayName": "Azure Blob Storage",
+   "version": "1.0.0",
+   "description": "Microsoft Azure Blob Storage container (Shared Key auth, SAS download links).",
+   "openlist": [
+    "Azure Blob Storage"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Microsoft Azure Blob Storage container (Shared Key auth, SAS download links).": "Microsoft Azure Blob Storage 容器（共享密钥认证，SAS 链接下载）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/azure-blob.js",
+   "sha256": "02bcc4aa6cea314fd4f51ad41d87035010789bc8b3b28a2d861c5e32f30af269"
+  },
+  {
+   "name": "backblaze",
+   "displayName": "Backblaze B2",
+   "version": "1.0.0",
+   "description": "Backblaze B2 cloud storage. Files can be read through your own domain on Cloudflare, for which Backblaze does not charge traffic, also from private buckets.",
+   "tags": [
+    "Backblaze S3"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Backblaze B2 cloud storage. Files can be read through your own domain on Cloudflare, for which Backblaze does not charge traffic, also from private buckets.": "Backblaze B2 云存储。可以通过你在 Cloudflare 上的域名读取文件，Backblaze 不收这部分流量费，私有存储桶也能用。"
+    },
+    "en": {}
+   },
+   "file": "drivers/backblaze.js",
+   "sha256": "6de37e38ec9d43b0ab42a0d64c37578e75208ae2b6cd9e401f04e143b215ae45"
+  },
+  {
+   "name": "baidu-netdisk",
+   "displayName": "百度网盘",
+   "version": "1.0.0",
+   "description": "Baidu Netdisk via the official xpan open API.",
+   "openlist": [
+    "BaiduNetdisk"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Baidu Netdisk via the official xpan open API.": "通过官方 xpan 开放 API 访问百度网盘。"
+    },
+    "en": {
+     "百度网盘": "Baidu Netdisk"
+    }
+   },
+   "file": "drivers/baidu-netdisk.js",
+   "sha256": "b2d17082a18f66d1e9e820f562fbb96b4108f3a7088b5cf5044e7a84aba47351"
+  },
+  {
+   "name": "baidu-photo",
+   "displayName": "一刻相册",
+   "version": "1.0.0",
+   "description": "Baidu Photo (一刻相册) via the web API and a browser cookie.",
+   "openlist": [
+    "BaiduPhoto"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Baidu Photo (一刻相册) via the web API and a browser cookie.": "通过网页版 API 和浏览器 Cookie 访问一刻相册。"
+    },
+    "en": {
+     "一刻相册": "Baidu Photo",
+     "Baidu Photo (一刻相册) via the web API and a browser cookie.": "Baidu Photo via the web API and a browser cookie."
+    }
+   },
+   "file": "drivers/baidu-photo.js",
+   "sha256": "553e3b0c1f9e92bb08065ece6bc351aafa373afbc167f6b0e0afa784d6b48114"
+  },
+  {
+   "name": "bunny-storage",
+   "displayName": "Bunny Storage",
+   "version": "1.0.0",
+   "description": "bunny.net Edge Storage zone, with optional Pull Zone (CDN) links and token authentication.",
+   "openlist": [
+    "Bunny Storage"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "bunny.net Edge Storage zone, with optional Pull Zone (CDN) links and token authentication.": "bunny.net 边缘存储区，可选用 Pull Zone（CDN）链接和令牌认证。"
+    },
+    "en": {}
+   },
+   "file": "drivers/bunny-storage.js",
+   "sha256": "627a4744aa8be07df5039153e34fcf6f4997bef6afd0a423bca8095f60f1c5e4"
+  },
+  {
+   "name": "chaoxing",
+   "displayName": "超星小组盘",
+   "version": "1.0.0",
+   "description": "超星 (ChaoXing) group drive. Single file limit 2 GB, no total quota.",
+   "openlist": [
+    "ChaoXingGroupDrive"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "超星 (ChaoXing) group drive. Single file limit 2 GB, no total quota.": "超星小组网盘。单文件最大 2 GB，总容量不限。"
+    },
+    "en": {
+     "超星小组盘": "ChaoXing Group Drive",
+     "超星 (ChaoXing) group drive. Single file limit 2 GB, no total quota.": "ChaoXing group drive. Single file limit 2 GB, no total quota."
+    }
+   },
+   "file": "drivers/chaoxing.js",
+   "sha256": "be8e046dc53f9040a3111b08bd8bc2ae7a59fd8906c87ed3b07e55d8393e324d"
+  },
+  {
+   "name": "chunk",
+   "displayName": "Chunk",
+   "version": "1.0.0",
+   "description": "Split files into fixed-size parts stored on another cf-pan path.",
+   "openlist": [
+    "Chunk"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Chunk": "Chunk 分块存储",
+     "Split files into fixed-size parts stored on another cf-pan path.": "将文件切成固定大小的分片，存放到另一个网盘路径。"
+    },
+    "en": {}
+   },
+   "file": "drivers/chunk.js",
+   "sha256": "6a4cee7e2e78b9f8d33e51014a0dfeb2773f5017dd568a9f0b236d068c939de8"
+  },
+  {
+   "name": "cloudflare-imgbed",
+   "displayName": "CloudFlare ImgBed",
+   "version": "1.0.0",
+   "description": "Files hosted on a CloudFlare-ImgBed image hosting instance.",
+   "openlist": [
+    "cloudflare_imgbed"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "CloudFlare ImgBed": "CloudFlare ImgBed 图床",
+     "Files hosted on a CloudFlare-ImgBed image hosting instance.": "存放在 CloudFlare-ImgBed 图床实例上的文件。"
+    },
+    "en": {}
+   },
+   "file": "drivers/cloudflare-imgbed.js",
+   "sha256": "52e46b0a3c25d72a56d7b1728a40d20a387b0af4f237ec952bd0c2dd33ae1318"
+  },
+  {
+   "name": "cloudreve",
+   "displayName": "Cloudreve",
+   "version": "1.0.0",
+   "description": "Cloudreve V3 server (/api/v3).",
+   "openlist": [
+    "Cloudreve"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Cloudreve V3 server (/api/v3).": "Cloudreve V3 服务器（/api/v3）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/cloudreve.js",
+   "sha256": "ffc651996ac0adc9f256cbcf46be8ff89249f0b4b030c78348c250a70802769d"
+  },
+  {
+   "name": "cloudreve-v4",
+   "displayName": "Cloudreve V4",
+   "version": "1.0.0",
+   "description": "Cloudreve V4 server (/api/v4).",
+   "openlist": [
+    "Cloudreve V4"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Cloudreve V4 server (/api/v4).": "Cloudreve V4 服务器（/api/v4）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/cloudreve-v4.js",
+   "sha256": "2b86b196f197cea65ef390d6e4b11d0ec0ad6a62eb1f0af8eb13b7178a44055f"
+  },
+  {
+   "name": "cnb-releases",
+   "displayName": "CNB Releases",
+   "version": "1.0.0",
+   "description": "Release assets of a cnb.cool repository.",
+   "openlist": [
+    "CNB Releases"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Release assets of a cnb.cool repository.": "cnb.cool 仓库的 Release 附件。"
+    },
+    "en": {}
+   },
+   "file": "drivers/cnb-releases.js",
+   "sha256": "7111e1f53f832c3f2bc7259a7ef4c69751039cd4844feb6b114dd552c7addc9d"
+  },
+  {
+   "name": "crypt",
+   "displayName": "Crypt",
+   "version": "1.0.0",
+   "description": "rclone-compatible encryption layer on top of another cf-pan path.",
+   "openlist": [
+    "Crypt"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Crypt": "Crypt 加密",
+     "rclone-compatible encryption layer on top of another cf-pan path.": "在另一个网盘路径之上增加一层与 rclone 兼容的加密。"
+    },
+    "en": {}
+   },
+   "file": "drivers/crypt.js",
+   "sha256": "dde20c8d3d59bc2d894a259c98383bfab29623a72a846c369da8db226a22aee6"
+  },
+  {
+   "name": "ctfile",
+   "displayName": "城通网盘",
+   "version": "1.0.0",
+   "description": "城通网盘 (CtFile) through the official OpenAPI with a session token.",
+   "openlist": [
+    "CtFile"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "城通网盘 (CtFile) through the official OpenAPI with a session token.": "通过官方 OpenAPI 和会话令牌访问城通网盘。"
+    },
+    "en": {
+     "城通网盘": "CtFile",
+     "城通网盘 (CtFile) through the official OpenAPI with a session token.": "CtFile through the official OpenAPI with a session token."
+    }
+   },
+   "file": "drivers/ctfile.js",
+   "sha256": "1e28d7c9a34b81843ba490edc0daa78348a31fc38d60488f974247353084754b"
+  },
+  {
+   "name": "degoo",
+   "displayName": "Degoo",
+   "version": "1.0.0",
+   "description": "Degoo cloud storage through its GraphQL API.",
+   "openlist": [
+    "Degoo"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Degoo cloud storage through its GraphQL API.": "通过 GraphQL API 访问 Degoo 云存储。"
+    },
+    "en": {}
+   },
+   "file": "drivers/degoo.js",
+   "sha256": "a15772101c077dbee31664d65b0c1439dd827b601fd2a143c956e30c7273d1c3"
+  },
+  {
+   "name": "doubao",
+   "displayName": "豆包",
+   "version": "1.0.0",
+   "description": "Doubao (豆包) AI cloud space, via the web API with a browser cookie.",
+   "openlist": [
+    "Doubao"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Doubao (豆包) AI cloud space, via the web API with a browser cookie.": "通过网页版 API 和浏览器 Cookie 访问豆包 AI 云空间。"
+    },
+    "en": {
+     "豆包": "Doubao",
+     "Doubao (豆包) AI cloud space, via the web API with a browser cookie.": "Doubao AI cloud space, via the web API with a browser cookie."
+    }
+   },
+   "file": "drivers/doubao.js",
+   "sha256": "d205af76953e968a6a3a7f92519704558bbf3d2817d19b245f861f406961f731"
+  },
+  {
+   "name": "doubao-new",
+   "displayName": "豆包 (新版)",
+   "version": "1.0.0",
+   "description": "Doubao cloud drive (Feishu-backed aispace) via the web API with DPoP auth.",
+   "openlist": [
+    "DoubaoNew"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Doubao cloud drive (Feishu-backed aispace) via the web API with DPoP auth.": "通过网页版 API 和 DPoP 认证访问豆包云盘（基于飞书的 aispace）。"
+    },
+    "en": {
+     "豆包 (新版)": "Doubao (new)"
+    }
+   },
+   "file": "drivers/doubao-new.js",
+   "sha256": "e47b024be5bf8aa372a5e043a235faef36d667759340b7509ad72046ce54a795"
+  },
+  {
+   "name": "doubao-share",
+   "displayName": "豆包分享",
+   "version": "1.0.0",
+   "description": "Browse Doubao (豆包) share links.",
+   "openlist": [
+    "DoubaoShare"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse Doubao (豆包) share links.": "浏览豆包分享链接。"
+    },
+    "en": {
+     "豆包分享": "Doubao Share",
+     "Browse Doubao (豆包) share links.": "Browse Doubao share links."
+    }
+   },
+   "file": "drivers/doubao-share.js",
+   "sha256": "1d151abf2235750be2c7e9b56911aa690b0a6e7b279263ad4a33a0ccfe382f64"
+  },
+  {
+   "name": "dropbox",
+   "displayName": "Dropbox",
+   "version": "1.0.0",
+   "description": "Dropbox via API v2 (refresh-token auth with your own app key/secret).",
+   "openlist": [
+    "Dropbox"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Dropbox via API v2 (refresh-token auth with your own app key/secret).": "通过 API v2 访问 Dropbox（使用你自己的 App Key/Secret 和刷新令牌认证）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/dropbox.js",
+   "sha256": "a17f69b34af26c1526f42ce1f2fe4bfeed86cacf9b185171fa0cd64839bbfbbc"
+  },
+  {
+   "name": "emby",
+   "displayName": "Emby",
+   "version": "1.0.0",
+   "description": "Browse and stream an Emby media server library (read-only).",
+   "openlist": [
+    "Emby"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse and stream an Emby media server library (read-only).": "浏览和播放 Emby 媒体服务器的媒体库（只读）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/emby.js",
+   "sha256": "a1939e94b5d2110319fb73a1052794d116d298ee0e39734361fa75f01ddbf15c"
+  },
+  {
+   "name": "febbox",
+   "displayName": "FebBox",
+   "version": "1.0.0",
+   "description": "FebBox through its OAuth API (no upload).",
+   "openlist": [
+    "FebBox"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "FebBox through its OAuth API (no upload).": "通过 OAuth API 访问 FebBox（不支持上传）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/febbox.js",
+   "sha256": "0a4553dacddd7af6a82076c448d15dac1973722858683f6143865c76b9a31762"
+  },
+  {
+   "name": "ftp",
+   "displayName": "FTP",
+   "version": "1.0.0",
+   "description": "FTP / FTPS server via Cloudflare TCP sockets. The server must be reachable from the public Internet: Workers cannot connect to private or LAN IP addresses.",
+   "openlist": [
+    "FTP"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "FTP / FTPS server via Cloudflare TCP sockets. The server must be reachable from the public Internet: Workers cannot connect to private or LAN IP addresses.": "FTP / FTPS 服务器，必须能从本服务器访问。"
+    },
+    "en": {
+     "FTP / FTPS server via Cloudflare TCP sockets. The server must be reachable from the public Internet: Workers cannot connect to private or LAN IP addresses.": "FTP / FTPS server. It must be reachable from this server."
+    }
+   },
+   "file": "drivers/ftp.js",
+   "sha256": "1e398eaa6d49108a0d53cb50a2109d8bc2cc5bfb9d5caf416703621bbd53fe06"
+  },
+  {
+   "name": "github",
+   "displayName": "GitHub Repository",
+   "version": "1.0.0",
+   "description": "Browse and edit the files of a GitHub repository. Every change becomes a commit.",
+   "openlist": [
+    "GitHub API"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "GitHub Repository": "GitHub 仓库",
+     "Browse and edit the files of a GitHub repository. Every change becomes a commit.": "浏览和编辑 GitHub 仓库中的文件，每次修改都会生成一个提交。"
+    },
+    "en": {}
+   },
+   "file": "drivers/github.js",
+   "sha256": "853e185a014b68fb879def13e8eecd5112a9a7b8173086f98f3e48aadfc964f6"
+  },
+  {
+   "name": "github-releases",
+   "displayName": "GitHub Releases",
+   "version": "1.0.0",
+   "description": "Browse release assets of one or more GitHub repositories.",
+   "openlist": [
+    "GitHub Releases"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse release assets of one or more GitHub repositories.": "浏览一个或多个 GitHub 仓库的 Release 附件。"
+    },
+    "en": {}
+   },
+   "file": "drivers/github-releases.js",
+   "sha256": "e008df4189f57170079478d2a99cc1caef481cfbb5223b1aeb0ff55b261a0609"
+  },
+  {
+   "name": "google-drive",
+   "displayName": "Google Drive",
+   "version": "1.0.0",
+   "description": "Google Drive (My Drive and shared drives) via the Drive v3 API.",
+   "openlist": [
+    "GoogleDrive"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Google Drive (My Drive and shared drives) via the Drive v3 API.": "通过 Drive v3 API 访问 Google Drive（我的云端硬盘和共享云端硬盘）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/google-drive.js",
+   "sha256": "dceccff44869f78baf499abef32556d238af63421fa473015100a2dd124fadce"
+  },
+  {
+   "name": "google-photo",
+   "displayName": "Google Photos",
+   "version": "1.0.0",
+   "description": "Google Photos library (all media, albums and shared albums) through the Photos Library API.",
+   "openlist": [
+    "GooglePhoto"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Google Photos library (all media, albums and shared albums) through the Photos Library API.": "通过 Photos Library API 访问 Google Photos（所有媒体、相册和共享相册）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/google-photo.js",
+   "sha256": "b5c3e0ea87bb278cc18e8f5d2b1e86800fecb5451fff2494f2d734356225fcde"
+  },
+  {
+   "name": "guangyapan",
+   "displayName": "光鸭云盘",
+   "version": "1.0.0",
+   "description": "GuangYaPan (光鸭云盘) cloud drive.",
+   "openlist": [
+    "GuangYaPan"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "GuangYaPan (光鸭云盘) cloud drive.": "光鸭云盘。"
+    },
+    "en": {
+     "光鸭云盘": "GuangYaPan",
+     "GuangYaPan (光鸭云盘) cloud drive.": "GuangYaPan cloud drive."
+    }
+   },
+   "file": "drivers/guangyapan.js",
+   "sha256": "3f95fc761480cc116196b47f5ab5764c2108b637ca374f684a0e7fda71acd5c1"
+  },
+  {
+   "name": "halalcloud-open",
+   "displayName": "HalalCloud Open",
+   "version": "1.0.0",
+   "description": "HalalCloud (2dland) through the open platform API.",
+   "openlist": [
+    "HalalCloudOpen"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "HalalCloud (2dland) through the open platform API.": "通过开放平台 API 访问 HalalCloud（2dland）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/halalcloud-open.js",
+   "sha256": "2c5fdeeaf193ca3d1d06e8fd9b35c180140a7f04af13849ddf7363a9851696ce"
+  },
+  {
+   "name": "ilanzou",
+   "displayName": "蓝奏云优享版 / 飞机盘",
+   "version": "1.0.0",
+   "description": "iLanzou (蓝奏云优享版) or FeijiPan (飞机盘), selected by the Site option.",
+   "openlist": [
+    "ILanZou",
+    "FeijiPan"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "iLanzou (蓝奏云优享版) or FeijiPan (飞机盘), selected by the Site option.": "蓝奏云优享版或飞机盘，由“站点”选项决定。"
+    },
+    "en": {
+     "蓝奏云优享版 / 飞机盘": "iLanzou / FeijiPan",
+     "iLanzou (蓝奏云优享版) or FeijiPan (飞机盘), selected by the Site option.": "iLanzou or FeijiPan, selected by the Site option."
+    }
+   },
+   "file": "drivers/ilanzou.js",
+   "sha256": "5170631af595b8c26d97dc75b4aeb71fc0718d11df00287013eb057fbed93ef0"
+  },
+  {
+   "name": "ipfs-api",
+   "displayName": "IPFS API",
+   "version": "1.0.0",
+   "description": "IPFS through a Kubo RPC endpoint; read-only for ipfs/ipns paths, read-write in MFS mode.",
+   "openlist": [
+    "IPFS API"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "IPFS through a Kubo RPC endpoint; read-only for ipfs/ipns paths, read-write in MFS mode.": "通过 Kubo RPC 接口访问 IPFS；ipfs/ipns 路径只读，MFS 模式可读写。"
+    },
+    "en": {}
+   },
+   "file": "drivers/ipfs-api.js",
+   "sha256": "a81392de7142b6f265efeaa1453c25b388cb1f6fe46ff86d8568462efe51d9a9"
+  },
+  {
+   "name": "kodbox",
+   "displayName": "KodBox",
+   "version": "1.0.0",
+   "description": "KodBox (可道云) self-hosted cloud via its web API.",
+   "openlist": [
+    "KodBox"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "KodBox": "可道云 KodBox",
+     "KodBox (可道云) self-hosted cloud via its web API.": "通过网页版 API 访问自建的可道云（KodBox）。"
+    },
+    "en": {
+     "KodBox (可道云) self-hosted cloud via its web API.": "KodBox self-hosted cloud via its web API."
+    }
+   },
+   "file": "drivers/kodbox.js",
+   "sha256": "19af2529c218b7daae61816a189ead2d4e27c0f38f734a10a6a2666643f5fe00"
+  },
+  {
+   "name": "koofr",
+   "displayName": "Koofr",
+   "version": "1.0.0",
+   "description": "Koofr cloud storage (and Digi Storage) over WebDAV, including connected Dropbox / Google Drive / OneDrive accounts.",
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Koofr cloud storage (and Digi Storage) over WebDAV, including connected Dropbox / Google Drive / OneDrive accounts.": "通过 WebDAV 访问 Koofr 云存储（及 Digi Storage），包括已关联的 Dropbox / Google Drive / OneDrive 账号。"
+    },
+    "en": {}
+   },
+   "file": "drivers/koofr.js",
+   "sha256": "1440e6c8023794a0e1e46d97d571496630e76925e26ce7a589484245a22f2933"
+  },
+  {
+   "name": "lanzou",
+   "displayName": "蓝奏云",
+   "version": "1.0.0",
+   "description": "Lanzou cloud (蓝奏云): web console with cookie/account, or a public share link.",
+   "openlist": [
+    "Lanzou"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Lanzou cloud (蓝奏云): web console with cookie/account, or a public share link.": "蓝奏云：使用 Cookie 或账号登录网页控制台，或访问公开分享链接。"
+    },
+    "en": {
+     "蓝奏云": "Lanzou Cloud",
+     "Lanzou cloud (蓝奏云): web console with cookie/account, or a public share link.": "Lanzou cloud: web console with cookie/account, or a public share link."
+    }
+   },
+   "file": "drivers/lanzou.js",
+   "sha256": "ffa49e3369faeecfe131cfba2b6561f6693575fd54099429c93ff78409e04c8f"
+  },
+  {
+   "name": "lenovonas-share",
+   "displayName": "联想个人云分享",
+   "version": "1.0.0",
+   "description": "Lenovo NAS (联想个人云) share links. Read-only.",
+   "openlist": [
+    "LenovoNasShare"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Lenovo NAS (联想个人云) share links. Read-only.": "联想个人云分享链接，只读。"
+    },
+    "en": {
+     "联想个人云分享": "Lenovo NAS Share",
+     "Lenovo NAS (联想个人云) share links. Read-only.": "Lenovo personal cloud share links. Read-only."
+    }
+   },
+   "file": "drivers/lenovonas-share.js",
+   "sha256": "c2b2e6023867a24f4df122f551b724d3846e9eb445587a9d70aa16814baf1da5"
+  },
+  {
+   "name": "mediafire",
+   "displayName": "MediaFire",
+   "version": "1.0.0",
+   "description": "MediaFire through its web API (cookie authentication).",
+   "openlist": [
+    "MediaFire"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "MediaFire through its web API (cookie authentication).": "通过网页版 API 访问 MediaFire（Cookie 认证）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/mediafire.js",
+   "sha256": "59282b4f8b2f0f73a519d96f54ed3743d4c23ed991bf13511e5ea80c734329f9"
+  },
+  {
+   "name": "mediatrack",
+   "displayName": "MediaTrack",
+   "version": "1.0.0",
+   "description": "MediaTrack (mediatrack.cn) media asset storage.",
+   "openlist": [
+    "MediaTrack"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "MediaTrack (mediatrack.cn) media asset storage.": "MediaTrack（mediatrack.cn）媒体资产存储。"
+    },
+    "en": {}
+   },
+   "file": "drivers/mediatrack.js",
+   "sha256": "81b9f3ff3651d8cc59cf8d563b091a158f53ea2c15fe3f4ac68bd9769059684d"
+  },
+  {
+   "name": "mega",
+   "displayName": "MEGA",
+   "version": "1.0.0",
+   "description": "MEGA (mega.nz) cloud storage. End-to-end encrypted, so downloads are decrypted and proxied by the Worker.",
+   "openlist": [
+    "Mega_nz"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "MEGA (mega.nz) cloud storage. End-to-end encrypted, so downloads are decrypted and proxied by the Worker.": "MEGA（mega.nz）云存储。端到端加密，下载时由服务器解密并中转。"
+    },
+    "en": {
+     "MEGA (mega.nz) cloud storage. End-to-end encrypted, so downloads are decrypted and proxied by the Worker.": "MEGA (mega.nz) cloud storage. End-to-end encrypted, so downloads are decrypted and proxied by the server."
+    }
+   },
+   "file": "drivers/mega.js",
+   "sha256": "f6d2cdaf6a846df0c92055e71f691176f8a967fdf746153fadf72fa94a99c2f8"
+  },
+  {
+   "name": "misskey",
+   "displayName": "Misskey",
+   "version": "1.0.0",
+   "description": "Misskey drive of an account on any Misskey instance.",
+   "openlist": [
+    "Misskey"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Misskey drive of an account on any Misskey instance.": "任意 Misskey 实例上某个账号的网盘。"
+    },
+    "en": {}
+   },
+   "file": "drivers/misskey.js",
+   "sha256": "f35b434c738e10bf8d096df6d187a458a2532ce8f6fb66751d81f24565b51acc"
+  },
+  {
+   "name": "mopan",
+   "displayName": "魔盘",
+   "version": "1.0.0",
+   "description": "MoPan (mopan.sc.189.cn). Warning: the service may store your password in clear text.",
+   "openlist": [
+    "MoPan"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "MoPan (mopan.sc.189.cn). Warning: the service may store your password in clear text.": "魔盘（mopan.sc.189.cn）。警告：该服务可能以明文保存你的密码。"
+    },
+    "en": {
+     "魔盘": "MoPan"
+    }
+   },
+   "file": "drivers/mopan.js",
+   "sha256": "cb60b9fa3c7027330e168903945569db50928594ea304eb6aa93e117fdda2362"
+  },
+  {
+   "name": "netease-music",
+   "displayName": "网易云音乐",
+   "version": "1.0.0",
+   "description": "NetEase Cloud Music (网易云音乐) personal cloud disk (音乐云盘).",
+   "openlist": [
+    "NeteaseMusic"
+   ],
+   "capabilities": {
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "NetEase Cloud Music (网易云音乐) personal cloud disk (音乐云盘).": "网易云音乐的个人音乐云盘。"
+    },
+    "en": {
+     "网易云音乐": "NetEase Cloud Music",
+     "NetEase Cloud Music (网易云音乐) personal cloud disk (音乐云盘).": "NetEase Cloud Music personal cloud disk."
+    }
+   },
+   "file": "drivers/netease-music.js",
+   "sha256": "0730726410811b56b92830beb23fb805ecb94b33aeccf66b37a19b17ee71b2cb"
+  },
+  {
+   "name": "onedrive",
+   "displayName": "OneDrive / SharePoint",
+   "version": "1.0.0",
+   "description": "Microsoft OneDrive (personal / business / 世纪互联) and SharePoint document libraries via Microsoft Graph.",
+   "openlist": [
+    "OneDrive"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Microsoft OneDrive (personal / business / 世纪互联) and SharePoint document libraries via Microsoft Graph.": "通过 Microsoft Graph 访问 OneDrive（个人版 / 商业版 / 世纪互联）和 SharePoint 文档库。"
+    },
+    "en": {
+     "Microsoft OneDrive (personal / business / 世纪互联) and SharePoint document libraries via Microsoft Graph.": "Microsoft OneDrive (personal / business / 21Vianet) and SharePoint document libraries via Microsoft Graph."
+    }
+   },
+   "file": "drivers/onedrive.js",
+   "sha256": "f19bea55e1c1974d525a7e284694168205f6c5b831a1dd0b029bcf1c4a73d2ed"
+  },
+  {
+   "name": "onedrive-app",
+   "displayName": "OneDrive App",
+   "version": "1.0.0",
+   "description": "OneDrive for Business / SharePoint through an Azure AD application (client credentials, no user login).",
+   "openlist": [
+    "OnedriveAPP"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "OneDrive for Business / SharePoint through an Azure AD application (client credentials, no user login).": "通过 Azure AD 应用访问 OneDrive 商业版 / SharePoint（客户端凭据，无需用户登录）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/onedrive-app.js",
+   "sha256": "f33053cc3e4ca1fc576b4de94aa69e85070aad44695358e1870a2ecaac48cfa3"
+  },
+  {
+   "name": "onedrive-sharelink",
+   "displayName": "OneDrive Sharelink",
+   "version": "1.0.0",
+   "description": "Mount a OneDrive for Business / SharePoint folder share link (optionally password protected).",
+   "openlist": [
+    "Onedrive Sharelink"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "OneDrive Sharelink": "OneDrive 分享链接",
+     "Mount a OneDrive for Business / SharePoint folder share link (optionally password protected).": "挂载 OneDrive 商业版 / SharePoint 的文件夹分享链接（支持密码保护）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/onedrive-sharelink.js",
+   "sha256": "3b9192fa8ecf6189fecc7bc322d68fbf1748838efabc9dbf6d037f5231c01e1f"
+  },
+  {
+   "name": "openlist",
+   "displayName": "OpenList / AList v3",
+   "version": "1.0.0",
+   "description": "Bridge to a remote OpenList or AList v3 server. Gives cf-pan access to every storage OpenList supports (115, 123pan, Quark, PikPak, Thunder, FTP, SFTP, SMB, local disks…).",
+   "openlist": [
+    "OpenList",
+    "AList V3"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Bridge to a remote OpenList or AList v3 server. Gives cf-pan access to every storage OpenList supports (115, 123pan, Quark, PikPak, Thunder, FTP, SFTP, SMB, local disks…).": "连接远程 OpenList 或 AList v3 服务器，从而使用 OpenList 支持的所有存储（115、123 云盘、夸克、PikPak、迅雷、FTP、SFTP、SMB、本地磁盘等）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/openlist.js",
+   "sha256": "cdd91fa5a2a10b80ca5faf1afbf5fc2b9bdf21fdd6fd5778e28775982bcc1bf7"
+  },
+  {
+   "name": "openlist-share",
+   "displayName": "OpenList Share",
+   "version": "1.0.0",
+   "description": "Mount a share link (/@s/<id>) published by a remote OpenList server. Read-only.",
+   "openlist": [
+    "OpenListShare"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "OpenList Share": "OpenList 分享",
+     "Mount a share link (/@s/<id>) published by a remote OpenList server. Read-only.": "挂载远程 OpenList 服务器发布的分享链接（/@s/<id>），只读。"
+    },
+    "en": {}
+   },
+   "file": "drivers/openlist-share.js",
+   "sha256": "785d0a30dca43617f578d05fdd467e7d96c175d241a715b49b6fb2324aa6f9ff"
+  },
+  {
+   "name": "pikpak",
+   "displayName": "PikPak",
+   "version": "1.0.0",
+   "description": "PikPak cloud drive.",
+   "openlist": [
+    "PikPak"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "PikPak cloud drive.": "PikPak 云盘。"
+    },
+    "en": {}
+   },
+   "file": "drivers/pikpak.js",
+   "sha256": "ec9a0962c42e828d8481c857f7260467110f5d86a2e169170518e8f9645c6ee8"
+  },
+  {
+   "name": "pikpak-share",
+   "displayName": "PikPak 分享",
+   "version": "1.0.0",
+   "description": "Browse a PikPak share link (read-only).",
+   "openlist": [
+    "PikPakShare"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Browse a PikPak share link (read-only).": "浏览 PikPak 分享链接（只读）。"
+    },
+    "en": {
+     "PikPak 分享": "PikPak Share"
+    }
+   },
+   "file": "drivers/pikpak-share.js",
+   "sha256": "e5f75e341f6fc903a8675b195c707a1798b4eaf0fb6602f62fd2dc053c1b3872"
+  },
+  {
+   "name": "proton-drive",
+   "displayName": "Proton Drive",
+   "version": "1.0.0",
+   "description": "Proton Drive (read-only). End-to-end encrypted: names and file blocks are decrypted inside the Worker. Needs a Workers paid plan (CPU time).",
+   "openlist": [
+    "ProtonDrive"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Proton Drive (read-only). End-to-end encrypted: names and file blocks are decrypted inside the Worker. Needs a Workers paid plan (CPU time).": "Proton Drive（只读）。端到端加密，文件名和内容在服务器上解密，会占用较多 CPU。"
+    },
+    "en": {
+     "Proton Drive (read-only). End-to-end encrypted: names and file blocks are decrypted inside the Worker. Needs a Workers paid plan (CPU time).": "Proton Drive (read-only). End-to-end encrypted: names and file blocks are decrypted on the server, which takes a fair amount of CPU."
+    }
+   },
+   "file": "drivers/proton-drive.js",
+   "sha256": "546225f5b63bb9ac400af5e7a4d607db7b137af6419ee6a1fd8a4e55cffa81a4"
+  },
+  {
+   "name": "quark-open",
+   "displayName": "夸克网盘 Open",
+   "version": "1.0.0",
+   "description": "Quark Drive (夸克网盘) through the open platform API.",
+   "openlist": [
+    "QuarkOpen"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Quark Drive (夸克网盘) through the open platform API.": "通过开放平台 API 访问夸克网盘。"
+    },
+    "en": {
+     "夸克网盘 Open": "Quark Open",
+     "Quark Drive (夸克网盘) through the open platform API.": "Quark Drive through the open platform API."
+    }
+   },
+   "file": "drivers/quark-open.js",
+   "sha256": "e6435c9444a459d833763704753bee49445a5b3dc46ee074b4533093f1df701d"
+  },
+  {
+   "name": "quark-uc",
+   "displayName": "夸克网盘 / UC网盘",
+   "version": "1.0.0",
+   "description": "Quark Drive (夸克网盘) or UC Drive (UC网盘) with a web cookie.",
+   "openlist": [
+    "Quark",
+    "UC"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Quark Drive (夸克网盘) or UC Drive (UC网盘) with a web cookie.": "使用网页 Cookie 访问夸克网盘或 UC网盘。"
+    },
+    "en": {
+     "夸克网盘 / UC网盘": "Quark / UC",
+     "Quark Drive (夸克网盘) or UC Drive (UC网盘) with a web cookie.": "Quark Drive or UC Drive with a web cookie."
+    }
+   },
+   "file": "drivers/quark-uc.js",
+   "sha256": "ac5e59ce58924a2a1a639a64ad314c5dcf88412b4b9af4d5d1d861a5df135d83"
+  },
+  {
+   "name": "quark-uc-tv",
+   "displayName": "夸克网盘 TV / UC网盘 TV",
+   "version": "1.0.0",
+   "description": "Quark Drive or UC Drive through the TV app API (QR code login).",
+   "openlist": [
+    "QuarkTV",
+    "UCTV"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Quark Drive or UC Drive through the TV app API (QR code login).": "通过 TV 应用 API 访问夸克网盘或 UC网盘（扫码登录）。"
+    },
+    "en": {
+     "夸克网盘 TV / UC网盘 TV": "Quark TV / UC TV"
+    }
+   },
+   "file": "drivers/quark-uc-tv.js",
+   "sha256": "536f26485d0e793d465dcb432725f44427c6abbed59d06e83746f39032954e60"
+  },
+  {
+   "name": "s3",
+   "displayName": "S3 Compatible",
+   "version": "1.0.0",
+   "description": "Any S3-compatible object storage: AWS S3, MinIO, Backblaze B2, Wasabi, Aliyun OSS, Tencent COS, Qiniu, DogeCloud…",
+   "openlist": [
+    "S3",
+    "Doge"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "S3 Compatible": "S3 兼容存储",
+     "Any S3-compatible object storage: AWS S3, MinIO, Backblaze B2, Wasabi, Aliyun OSS, Tencent COS, Qiniu, DogeCloud…": "任意兼容 S3 的对象存储：AWS S3、MinIO、Backblaze B2、Wasabi、阿里云 OSS、腾讯云 COS、七牛云、多吉云等。"
+    },
+    "en": {}
+   },
+   "file": "drivers/s3.js",
+   "sha256": "d287b760a9ec971d68ce06c1c5f78b0b9946f198dbc06c5c44efcaab50365ee0"
+  },
+  {
+   "name": "seafile",
+   "displayName": "Seafile",
+   "version": "1.0.0",
+   "description": "Seafile server through its Web API (api2).",
+   "openlist": [
+    "Seafile"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Seafile server through its Web API (api2).": "通过 Web API（api2）访问 Seafile 服务器。"
+    },
+    "en": {}
+   },
+   "file": "drivers/seafile.js",
+   "sha256": "3248a4a4410d7b5f049d98a0efa8c0127fd19da8a78bdee8fa57aede7e9b373e"
+  },
+  {
+   "name": "strm",
+   "displayName": "Strm",
+   "version": "1.0.0",
+   "description": "Virtual .strm files pointing at media on other cf-pan paths, for Emby/Jellyfin/Kodi.",
+   "openlist": [
+    "Strm"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Strm": "Strm 媒体链接",
+     "Virtual .strm files pointing at media on other cf-pan paths, for Emby/Jellyfin/Kodi.": "生成指向其他网盘路径中媒体文件的虚拟 .strm 文件，供 Emby/Jellyfin/Kodi 使用。"
+    },
+    "en": {}
+   },
+   "file": "drivers/strm.js",
+   "sha256": "7b414899548aa787be54b08e53fc88555bb920a18130759ccf1f3f44dcb733b7"
+  },
+  {
+   "name": "teambition",
+   "displayName": "Teambition",
+   "version": "1.0.0",
+   "description": "Teambition project files (China and international regions).",
+   "openlist": [
+    "Teambition"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Teambition project files (China and international regions).": "Teambition 项目文件（中国版和国际版）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/teambition.js",
+   "sha256": "bb820b955509c51ef1056f4156c9d62aea60490983542c522fe5fb913110888c"
+  },
+  {
+   "name": "teldrive",
+   "displayName": "Teldrive",
+   "version": "1.0.0",
+   "description": "Teldrive — Telegram-backed self-hosted drive.",
+   "openlist": [
+    "Teldrive"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Teldrive — Telegram-backed self-hosted drive.": "Teldrive：以 Telegram 为存储后端的自建网盘。"
+    },
+    "en": {}
+   },
+   "file": "drivers/teldrive.js",
+   "sha256": "974752320eccb34f34d1d47ce5619a3755d5d906df73d168113035e9937763cf"
+  },
+  {
+   "name": "terabox",
+   "displayName": "TeraBox",
+   "version": "1.0.0",
+   "description": "TeraBox through its web API (cookie login).",
+   "openlist": [
+    "Terabox"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "TeraBox through its web API (cookie login).": "通过网页版 API 访问 TeraBox（Cookie 登录）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/terabox.js",
+   "sha256": "5c5b5ac0ec4b4f15a29674c34e0be38eae7a1ea4db2e21d70e646568a7706e83"
+  },
+  {
+   "name": "thunder",
+   "displayName": "迅雷云盘",
+   "version": "1.0.0",
+   "description": "Xunlei / Thunder cloud drive (pan.xunlei.com).",
+   "openlist": [
+    "Thunder",
+    "ThunderExpert"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Xunlei / Thunder cloud drive (pan.xunlei.com).": "迅雷云盘（pan.xunlei.com）。"
+    },
+    "en": {
+     "迅雷云盘": "Thunder Cloud"
+    }
+   },
+   "file": "drivers/thunder.js",
+   "sha256": "dd774962063f7cf3325263f5f0245e6345eda719595cb4d0efb914003645cff8"
+  },
+  {
+   "name": "thunder-browser",
+   "displayName": "迅雷浏览器",
+   "version": "1.0.0",
+   "description": "Xunlei browser cloud drive (x-api-pan.xunlei.com), including the super safe box.",
+   "openlist": [
+    "ThunderBrowser",
+    "ThunderBrowserExpert"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Xunlei browser cloud drive (x-api-pan.xunlei.com), including the super safe box.": "迅雷浏览器云盘（x-api-pan.xunlei.com），包括超级保险箱。"
+    },
+    "en": {
+     "迅雷浏览器": "Thunder Browser"
+    }
+   },
+   "file": "drivers/thunder-browser.js",
+   "sha256": "960a4793b09eb428f9c047beebc1f08f6209a115e3aeddb13767581560bc9a54"
+  },
+  {
+   "name": "thunderx",
+   "displayName": "ThunderX",
+   "version": "1.0.0",
+   "description": "ThunderX cloud drive (xunleix.com).",
+   "openlist": [
+    "ThunderX",
+    "ThunderXExpert"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "ThunderX cloud drive (xunleix.com).": "ThunderX 云盘（xunleix.com）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/thunderx.js",
+   "sha256": "cdb40461465d9b1811c67414360a6b7830922f1e8ebb1a1d361d3cab2e300b66"
+  },
+  {
+   "name": "url-tree",
+   "displayName": "URL Tree",
+   "version": "1.0.0",
+   "description": "Read-only folder tree of direct links written as indented text (OpenList UrlTree format).",
+   "openlist": [
+    "UrlTree"
+   ],
+   "capabilities": {
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "URL Tree": "网址目录树",
+     "Read-only folder tree of direct links written as indented text (OpenList UrlTree format).": "用缩进文本编写的只读直链目录树（OpenList UrlTree 格式）。"
+    },
+    "en": {}
+   },
+   "file": "drivers/url-tree.js",
+   "sha256": "f6758d88a65dfaf72a7a84f6c7e44e20c5bf7e6dec7792f7d2119735c72b7bef"
+  },
+  {
+   "name": "uss",
+   "displayName": "又拍云 USS",
+   "version": "1.0.0",
+   "description": "UpYun cloud storage (USS) via the REST API, with anti-theft-chain signed download links.",
+   "openlist": [
+    "USS"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "multipart": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "UpYun cloud storage (USS) via the REST API, with anti-theft-chain signed download links.": "通过 REST API 访问又拍云存储（USS），支持防盗链签名下载链接。"
+    },
+    "en": {
+     "又拍云 USS": "UpYun USS"
+    }
+   },
+   "file": "drivers/uss.js",
+   "sha256": "91fc18b36d8b8ec19a7dd2934d4baec3195af3217c21bb8ac748a83d4dfe17f5"
+  },
+  {
+   "name": "webdav",
+   "displayName": "WebDAV",
+   "version": "1.0.0",
+   "description": "Any WebDAV server: Nextcloud, ownCloud, Jianguoyun (坚果云), Synology, rclone, another OpenList…",
+   "openlist": [
+    "WebDav"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Any WebDAV server: Nextcloud, ownCloud, Jianguoyun (坚果云), Synology, rclone, another OpenList…": "任意 WebDAV 服务器：Nextcloud、ownCloud、坚果云、群晖、rclone、另一个 OpenList 等。"
+    },
+    "en": {
+     "Any WebDAV server: Nextcloud, ownCloud, Jianguoyun (坚果云), Synology, rclone, another OpenList…": "Any WebDAV server: Nextcloud, ownCloud, Jianguoyun, Synology, rclone, another OpenList…"
+    }
+   },
+   "file": "drivers/webdav.js",
+   "sha256": "26b6c118cb9b6b9344f8db92b03c7c5581be89ffdf78c6bb33f8fd86cb1ae00d"
+  },
+  {
+   "name": "weiyun",
+   "displayName": "腾讯微云",
+   "version": "1.0.0",
+   "description": "Tencent WeiYun (weiyun.com) via its web API.",
+   "openlist": [
+    "WeiYun"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "remove": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Tencent WeiYun (weiyun.com) via its web API.": "通过网页版 API 访问腾讯微云（weiyun.com）。"
+    },
+    "en": {
+     "腾讯微云": "Tencent WeiYun"
+    }
+   },
+   "file": "drivers/weiyun.js",
+   "sha256": "31ac5294c0bc88852a073f04ed373d34b3ec90f2749283f6ce2532563730661c"
+  },
+  {
+   "name": "wopan",
+   "displayName": "联通云盘",
+   "version": "1.0.0",
+   "description": "China Unicom WoPan (pan.wo.cn).",
+   "openlist": [
+    "WoPan"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "China Unicom WoPan (pan.wo.cn).": "中国联通云盘（pan.wo.cn）。"
+    },
+    "en": {
+     "联通云盘": "China Unicom Cloud"
+    }
+   },
+   "file": "drivers/wopan.js",
+   "sha256": "4e44079dc33a5cc9df7cfc9de176822376c0187965e00013e5222e4ce9b9d532"
+  },
+  {
+   "name": "wps",
+   "displayName": "WPS 云盘",
+   "version": "1.0.0",
+   "description": "WPS cloud drive / Kdocs (personal or business) via browser cookie.",
+   "openlist": [
+    "WPS"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "WPS cloud drive / Kdocs (personal or business) via browser cookie.": "通过浏览器 Cookie 访问 WPS 云盘 / 金山文档（个人版或企业版）。"
+    },
+    "en": {
+     "WPS 云盘": "WPS Cloud"
+    }
+   },
+   "file": "drivers/wps.js",
+   "sha256": "972d0e9155c5f014731fea57c8db434c59bdffa1ade856efd883d151a8f0ab9a"
+  },
+  {
+   "name": "yandex-disk",
+   "displayName": "Yandex Disk",
+   "version": "1.0.0",
+   "description": "Yandex Disk via the official REST API.",
+   "openlist": [
+    "YandexDisk"
+   ],
+   "capabilities": {
+    "mkdir": true,
+    "rename": true,
+    "move": true,
+    "copy": true,
+    "remove": true,
+    "upload": true,
+    "range": true
+   },
+   "texts": {
+    "zh": {
+     "Yandex Disk via the official REST API.": "通过官方 REST API 访问 Yandex Disk。"
+    },
+    "en": {}
+   },
+   "file": "drivers/yandex-disk.js",
+   "sha256": "3da8718b0f6f33fab1a2c92f22c96d5e21744da9d18894edd5cd138d9481cf1d"
+  }
+ ]
+}

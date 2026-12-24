@@ -1,0 +1,19 @@
+{
+  "name": "nodepan-drivers",
+  "private": true,
+  "type": "module",
+  "description": "Storage drivers for NodePan, installed through its driver market.",
+  "license": "AGPL-3.0-only",
+  "packageManager": "pnpm@9.12.1",
+  "scripts": {
+    "build": "tsx scripts/build.mts",
+    "check": "tsx scripts/check.mts",
+    "docs": "tsx scripts/docs.mts",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "esbuild": "^0.28.0",
+    "tsx": "^4.23.15"
+  }
+}
