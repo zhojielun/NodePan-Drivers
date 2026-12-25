@@ -1,12 +1,50 @@
 /** Stand-in for `cloudflare:sockets` on Node, covering what the FTP driver uses. */
 import net from "node:net";
 import tls from "node:tls";
-import { Duplex } from "node:stream";
+import type { Duplex } from "node:stream";
 
 interface Options {
   /** "off", "on" or "starttls". */
   secureTransport?: string;
   allowHalfOpen?: boolean;
+}
+
+/**
+ * Not `Duplex.toWeb`: its readable side only ends once the writable side has ended as well, but an FTP
+ * server tells that a listing is complete by closing its side of the connection.
+ */
+function webStreams(sock: Duplex, opened: Promise<unknown>) {
+  const readable = new ReadableStream<Uint8Array>({
+    start(ctrl) {
+      let over = false;
+      const finish = (how: () => void) => {
+        if (!over) how();
+        over = true;
+      };
+      sock.on("data", (chunk: Buffer) => {
+        if (over) return;
+        ctrl.enqueue(new Uint8Array(chunk));
+        if ((ctrl.desiredSize ?? 0) <= 0) sock.pause();
+      });
+      sock.once("end", () => finish(() => ctrl.close()));
+      sock.once("error", (err) => finish(() => ctrl.error(err)));
+      sock.once("close", () => finish(() => ctrl.error(new Error("connection closed"))));
+    },
+    pull: () => void sock.resume(),
+    cancel: () => void sock.destroy(),
+  });
+  const writable = new WritableStream<Uint8Array>({
+    write: (chunk) => new Promise<void>((resolve, reject) => void sock.write(chunk, (err) => (err ? reject(err) : resolve()))),
+    async close() {
+      await opened; // ending it during the TLS handshake would break the handshake (empty files)
+      await new Promise<void>((resolve, reject) => {
+        sock.once("error", reject);
+        sock.end(() => resolve());
+      });
+    },
+    abort: () => void sock.destroy(),
+  });
+  return { readable, writable };
 }
 
 class NodeSocket {
@@ -29,7 +67,7 @@ class NodeSocket {
     this.opened.catch(() => {});
     this.closed = new Promise((resolve) => sock.once("close", () => resolve()));
     sock.on("error", () => {}); // reported through the streams and `opened`
-    const web = Duplex.toWeb(sock) as unknown as { readable: ReadableStream<Uint8Array>; writable: WritableStream<Uint8Array> };
+    const web = webStreams(sock, this.opened);
     this.readable = web.readable;
     this.writable = web.writable;
   }

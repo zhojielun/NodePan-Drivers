@@ -120,7 +120,10 @@ export default defineDriver<Config>({
 
     const driver: Driver = {
       async init() {
-        await withConn(async () => {});
+        // Some servers answer the listing of a missing folder with an empty one.
+        await withConn(async (c) => {
+          if (root !== "/") await c.ok("CWD", root, [250, 200]);
+        });
       },
 
       async list(dir) {

@@ -162,7 +162,39 @@ function charset(label) {
 // scripts/sockets.ts
 import net from "node:net";
 import tls from "node:tls";
-import { Duplex } from "node:stream";
+function webStreams(sock, opened) {
+  const readable = new ReadableStream({
+    start(ctrl) {
+      let over = false;
+      const finish = (how) => {
+        if (!over) how();
+        over = true;
+      };
+      sock.on("data", (chunk) => {
+        if (over) return;
+        ctrl.enqueue(new Uint8Array(chunk));
+        if ((ctrl.desiredSize ?? 0) <= 0) sock.pause();
+      });
+      sock.once("end", () => finish(() => ctrl.close()));
+      sock.once("error", (err) => finish(() => ctrl.error(err)));
+      sock.once("close", () => finish(() => ctrl.error(new Error("connection closed"))));
+    },
+    pull: () => void sock.resume(),
+    cancel: () => void sock.destroy()
+  });
+  const writable = new WritableStream({
+    write: (chunk) => new Promise((resolve, reject) => void sock.write(chunk, (err) => err ? reject(err) : resolve())),
+    async close() {
+      await opened;
+      await new Promise((resolve, reject) => {
+        sock.once("error", reject);
+        sock.end(() => resolve());
+      });
+    },
+    abort: () => void sock.destroy()
+  });
+  return { readable, writable };
+}
 var NodeSocket = class _NodeSocket {
   constructor(sock, ready) {
     this.sock = sock;
@@ -177,7 +209,7 @@ var NodeSocket = class _NodeSocket {
     this.closed = new Promise((resolve) => sock.once("close", () => resolve()));
     sock.on("error", () => {
     });
-    const web = Duplex.toWeb(sock);
+    const web = webStreams(sock, this.opened);
     this.readable = web.readable;
     this.writable = web.writable;
   }
@@ -591,7 +623,8 @@ var src_default = defineDriver({
     }
     const driver = {
       async init() {
-        await withConn(async () => {
+        await withConn(async (c) => {
+          if (root !== "/") await c.ok("CWD", root, [250, 200]);
         });
       },
       async list(dir) {
