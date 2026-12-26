@@ -141,13 +141,20 @@ var src_default = defineDriver({
       { key: "url", label: "Server URL", type: "url", required: true, placeholder: "https://dav.jianguoyun.com/dav/" },
       { key: "username", label: "Username", type: "string" },
       { key: "password", label: "Password", type: "password", help: "For Jianguoyun use an application password." },
-      { key: "rootPath", label: "Root path", type: "string", default: "/", help: "Folder on the server to use as the mount root." }
+      { key: "rootPath", label: "Root path", type: "string", default: "/", help: "Folder on the server to use as the mount root." },
+      {
+        key: "replaceFiles",
+        label: "Replace files when saving",
+        type: "boolean",
+        default: false,
+        help: "For servers that keep the old file and add a numbered copy, such as CloudFlare ImgBed. Uploads under a temporary name first, then replaces the old file."
+      }
     ]
   },
   create(ctx) {
     const c = ctx.config;
     if (!c.url) throw new DriverError("INVALID_CONFIG", "url is required");
-    return createWebdav(ctx, { url: c.url, username: c.username, password: c.password, rootPath: c.rootPath });
+    return createWebdav(ctx, { url: c.url, username: c.username, password: c.password, rootPath: c.rootPath, replaceFiles: c.replaceFiles });
   }
 });
 function createWebdav(ctx, c) {
@@ -235,8 +242,26 @@ function createWebdav(ctx, c) {
     },
     async put(dir, file) {
       const headers = { "content-type": file.mime || mimeFromName(file.name) };
+      const path = joinRel(p(dir), file.name);
+      const existing = async () => (await driver.get(path))?.isDir === false;
+      const replace = c.replaceFiles && await existing();
       const { body } = await fileBody(file);
-      await dav("PUT", urlOf(joinRel(p(dir), file.name)), headers, body);
+      if (!replace) return void await dav("PUT", urlOf(path), headers, body);
+      const temp = joinRel(p(dir), `nodepan-${crypto.randomUUID().slice(0, 13)}${/\.[^.]+$/.exec(file.name)?.[0] ?? ""}`);
+      const discard = () => dav("DELETE", urlOf(temp)).catch(() => {
+      });
+      try {
+        await dav("PUT", urlOf(temp), headers, body);
+      } catch (err) {
+        await discard();
+        throw err;
+      }
+      try {
+        await dav("MOVE", urlOf(temp), { destination: urlOf(path), overwrite: "T" });
+      } catch (err) {
+        if (await existing().catch(() => false)) await discard();
+        throw err;
+      }
     }
   };
   return driver;

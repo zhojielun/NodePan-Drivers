@@ -735,6 +735,8 @@ export const driverZh: Record<string, string> = {
   "Any WebDAV server: Nextcloud, ownCloud, Jianguoyun (坚果云), Synology, rclone, another OpenList…": "任意 WebDAV 服务器：Nextcloud、ownCloud、坚果云、群晖、rclone、另一个 OpenList 等。",
   "For Jianguoyun use an application password.": "坚果云请使用应用密码。",
   "Folder on the server to use as the mount root.": "服务器上用作挂载根目录的文件夹。",
+  "Replace files when saving": "保存时替换原文件",
+  "For servers that keep the old file and add a numbered copy, such as CloudFlare ImgBed. Uploads under a temporary name first, then replaces the old file.": "适用于保存同名文件时不覆盖、而是另存为带编号新文件的服务器，例如 CloudFlare ImgBed。开启后会先用临时文件名上传，成功后再替换旧文件。",
   "Tencent WeiYun (weiyun.com) via its web API.": "通过网页版 API 访问腾讯微云（weiyun.com）。",
   "dir_key of the root folder; empty = the main directory": "根文件夹的 dir_key；留空表示主目录",
   "The full Cookie header of www.weiyun.com after logging in with QQ or WeChat in a browser (QR login cannot run here).": "在浏览器用 QQ 或微信登录 www.weiyun.com 后，复制完整的 Cookie 请求头（此处无法扫码登录）。",

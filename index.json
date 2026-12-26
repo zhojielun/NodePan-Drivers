@@ -1264,7 +1264,7 @@
     "en": {}
    },
    "file": "drivers/koofr.js",
-   "sha256": "1440e6c8023794a0e1e46d97d571496630e76925e26ce7a589484245a22f2933"
+   "sha256": "32f4c6fc48b43178a53b2a84bc714f3e84b7f0a1a8f85b72902de8483c02ddd3"
   },
   {
    "name": "lanzou",
@@ -2076,7 +2076,7 @@
     }
    },
    "file": "drivers/webdav.js",
-   "sha256": "26b6c118cb9b6b9344f8db92b03c7c5581be89ffdf78c6bb33f8fd86cb1ae00d"
+   "sha256": "831d19a412ab97fe6a9d5cb6454109ccdc329184c7f5a0308918ee5c7d51aee7"
   },
   {
    "name": "weiyun",
